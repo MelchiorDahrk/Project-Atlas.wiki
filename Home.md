@@ -6,7 +6,7 @@ Sets currently covered by AtlAd:
 * Bloodmoon - cave door
 * Septims and Dwemer coins
 * Raven Rock buildings
-* Daedric statues - Azura, Sheogorath, Boethiah, Malacath
+* Daedric statues - Azura, Sheogorath, Boethiah, Malacath, Molag Bal and Mehrunes Dagon
 * Kelp
 * Limeware
 * Unique weapons - The Mace of Molag Bal
@@ -17,8 +17,7 @@ Sets currently covered by AtlAd:
 * Silverware
 * Dunmer furniture
 * Doors - Hlaalu and Velothi
-
-Sets covered by Project Atlas:
+* Statues - St. Olms and Delyn
 * Wood poles 
 * Bitter Coast mushrooms
 * Ebonheart dragon statue
@@ -33,7 +32,6 @@ Sets covered by Project Atlas:
 
 # Current WIPs
 * Sixth House
-* Daedric Statues - Molag Bal and Mehrunes Dagon
 * Ships
 
 # Planned Sets
@@ -44,7 +42,7 @@ Sets covered by Project Atlas:
 * Skaal buildings
 * Mournhold buildings
 * Strongholds - partially completed but needs some extra work
-* Statues - St. Olms and Rilms, Vivec, Dwemer
+* Statues - Vivec and Dwemer
 * Daedric ruins
 * Dwemer ruins
 * Ashlander set
